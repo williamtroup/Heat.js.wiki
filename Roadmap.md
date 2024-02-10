@@ -1,4 +1,4 @@
-Heat.js v2.0.0+:
+# Heat.js v2.0.0+:
 
 1.  Split out binding options so they can affect the views separately.
 
@@ -6,8 +6,9 @@ Heat.js v2.0.0+:
 
 3.  Local storage support for data.
 
+<br>
 
-Heat.js v3.0.0+:
+# Heat.js v3.0.0+:
 
 1. Add vertical view support for the main map.
 
