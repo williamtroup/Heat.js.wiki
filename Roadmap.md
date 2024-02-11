@@ -6,6 +6,10 @@
 
 3.  Local storage support for data.
 
+3.  More languages and themes.
+
+4.  View specific colors.
+
 <br>
 
 # Heat.js v3.0.0+:
