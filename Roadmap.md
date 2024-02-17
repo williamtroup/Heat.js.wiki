@@ -1,14 +1,14 @@
 # Heat.js v2.0.0+:
 
-1.  Split out binding options so they can affect the views separately. - COMPLETE
+1.  Split out binding options so they can affect the views separately. - **COMPLETE**
 
 2.  Add more views for breaking down data.
 
-3.  Local storage support for data. - COMPLETE
+3.  Local storage support for data. - **COMPLETE**
 
-3.  More languages and themes. - ONGOING
+3.  More languages and themes. - **ONGOING**
 
-4.  View specific colors. - COMPLETE
+4.  View specific colors. - **COMPLETE**
 
 <br>
 
