@@ -10,7 +10,7 @@
 
 4.  View specific colors. - **COMPLETE**
 
-5.  Data pulling. - **COMING IN v2.4.0**
+5.  Data pulling. - **COMPLETE**
 
 <br>
 
